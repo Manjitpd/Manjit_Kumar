@@ -2,7 +2,7 @@
 
 ## Repository Information
 - **Project Name**: Java Programming Solutions
-- **Name**: [Your Full Name]         
+- **Name**: Manjit Kumar
 - **Programming Language**: Java 
 - **IDE/Compiler**: Requires Java 8 or above
 
